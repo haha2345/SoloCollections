@@ -1,3 +1,8 @@
+> **本仓库已归档。** 后续开发与 Release 请使用新仓库：  
+> **https://github.com/haha2345/SoloCollectionsPlatform**
+>
+> **This repository is archived.** Continued development and releases live at  
+> **https://github.com/haha2345/SoloCollectionsPlatform**
 # SoloCollections：WoW 3.3.5a 收藏系统客户端
 
 [English](README.en.md) · [下载 v0.2.0](https://github.com/haha2345/SoloCollections/releases/tag/v0.2.0) · [服务端核心模块](https://github.com/haha2345/mod-solo-collections) · [安装](docs/INSTALLATION.zh-CN.md) · [参与贡献](CONTRIBUTING.md)
